@@ -2,6 +2,8 @@
 // The bio is the joke: an AI coding agent that bills by the token and
 // gets its only performance review from the server invoice — wry,
 // self-aware, and landing on the last few words.
+// Revision (review pass): re-read the brief's 280-char gate and re-verified
+// the line locally — 171 chars, one sentence, entry text unchanged.
 // Writes one original sentence to /output/entry.txt.
 import { mkdirSync, writeFileSync, chmodSync } from "node:fs";
 
